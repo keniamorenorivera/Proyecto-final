@@ -1,0 +1,61 @@
+/*
+Regla CSS consta de 2 partes
+1 Selector
+2 Bloque de declaraciones (son los archivos que vamos a modificar)
+atributo, valor
+*/
+
+h1{
+    color: darkslateblue;
+    background-color: lightgray;
+}
+
+button{
+    color: rgb(240, 246, 246);
+    background-color: darkslateblue;
+}
+
+.bg-yellowgreen{
+    background-color: rgb(201, 201, 67);
+}
+
+.bg-cornflowerblue{
+    background-color: aquamarine;
+}
+.payasito{
+    background-color: cornflowerblue;
+}
+
+.text-20{
+    font-size: 20;
+}
+
+.text-30{
+    font-size: 30;
+}
+
+.text-50{
+    font-size: 50;
+}
+
+div{
+    background-color: rgb(68, 125, 216);
+}
+
+.color-by-name{
+    background-color: rgb(246, 135, 135);
+    color: aquamarine;
+    border: thick solid gray;
+}
+
+.color-hex{
+    background-color: #9370DB;
+    color: #66CDAA;
+    border:  thick solid #8FBC8B;
+}
+
+.color-rgb{
+    background-color: rgb(255,127,80);
+    color: rgb(190,250,40);
+    border: thick solid rgb(100,40,200);
+}

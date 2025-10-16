@@ -1,0 +1,43 @@
+body {
+    background-color: cadetblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.contenedor{
+    background-color: cornflowerblue;
+    color: beige;
+    width: 80%;
+    border: solid thick gray;
+    border-radius: 8px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.caja{
+    display: flex;
+    flex-direction: row;
+}
+.caja label{
+    flex-basis: 150px;
+    margin: 5px 0px;
+}
+h2{
+    text-align: center;
+}
+
+button{
+    background-color: blueviolet;
+    color: antiquewhite;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 500ms;
+    margin-top: 20px;
+    padding: 8px;
+}
+
+button:hover{
+    background-color: aqua;
+}
