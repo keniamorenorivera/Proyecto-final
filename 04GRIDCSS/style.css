@@ -1,0 +1,55 @@
+.container{
+    background-color: rgb(77, 130, 216);
+    border: medium solid black;
+    width: 80%;
+    height: 80%;
+    display: grid; /*indica que usara Grid*/
+    /*3x3*/
+    grid-template-rows: 33% 33% 34%;
+    grid-template-columns: 25% 25% 50%;
+    /*4x4*/
+    grid-template-rows: 25% 25% 25% 25%;
+    grid-template-columns: 100px 50px 75px 1fr;
+    /*5x5*/
+    grid-template-rows: repeat(5, 1fr);
+    grid-template-columns: repeat(5,1fr);
+    /*segunda opcion para grids del mismo tamaño6x6*/
+    /*grid-template-rows: repeat(6, auto);
+    grid-template-columns: repeat(6, auto);*/
+
+}
+
+.item{
+    padding: 5px;
+    font-size: 14px;
+    border-color: blueviolet;
+    border: medium solid whitesmoke;
+}
+
+body{
+    background-color: rgb(220, 220, 165);
+    font-family:'Times New Roman', Times, serif;
+}
+
+.container .item:nth-child(1){
+    color: coral;
+    background-color: rgb(78, 108, 162);
+    grid-area: 1/1/3/6;
+    /*primera forma
+    grid-column-start: 1;
+    grid-column-end: 6;
+    grid-row-start: 1;
+    grid-row-end: 3;*/
+}
+
+/*.container .item:nth-child(2){
+    color: aqua;
+    background-color: rgb(78, 108, 162);
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}*/
+
+/*row-star/column-start/row-end/column-end*/
+
