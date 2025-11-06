@@ -1,0 +1,87 @@
+body {
+    background-color: var(--color-base);
+    color: var(--color-text);
+    /* Aplicar una fuente de buen aspecto y legible */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* 2. ENCABEZADO Y NAVEGACIÓN */
+.text-danger {
+    /* El título de la mueblería ahora usa el color primario de acento */
+    color: var(--color-primary-accent) !important;
+}
+
+.bg-light {
+    /* Asegurar que el fondo del header sea el color base */
+    background-color: var(--color-base) !important;
+}
+
+.nav-link {
+    color: var(--color-text) !important;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-primary-accent) !important;
+}
+
+/* 3. BOTONES Y ACENTOS */
+.text-primary, 
+.btn-primary {
+    background-color: var(--color-primary-accent) !important;
+    border-color: var(--color-primary-accent) !important;
+    color: white !important; /* Asegurar que el texto del botón sea blanco */
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secondary-accent) !important;
+    border-color: var(--color-secondary-accent) !important;
+    color: var(--color-text) !important;
+}
+
+/* Carrito Badge */
+.bg-danger {
+    background-color: var(--color-danger-muted) !important;
+}
+
+/* 4. TARJETAS (CARDS) DE PRODUCTOS Y CATEGORÍAS */
+.card {
+    border: 1px solid rgba(0, 0, 0, 0.05); /* Borde sutil */
+    border-radius: 6px;
+    transition: box-shadow 0.3s ease;
+}
+
+.card-title a,
+.card-body a {
+    color: var(--color-text);
+    text-decoration-color: var(--color-primary-accent);
+}
+
+.card-title a:hover {
+    color: var(--color-primary-accent);
+}
+
+/* Estilo para precios */
+.card-text {
+    color: var(--color-primary-accent) !important;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+/* 5. PIE DE PÁGINA (FOOTER) */
+.bg-dark {
+    background-color: var(--color-dark-bg) !important;
+}
+
+footer a {
+    color: var(--color-secondary-accent);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--color-base); /* Color base (claro) al hacer hover */
+}
