@@ -1,13 +1,4 @@
-/* ----------------------------------- */
-/* PALETA DE COLORES */
-/* Base: #9d5c74 (Malva Oscuro) */
-/* Triádico 1 (Acento Verde): #749d5c */
-/* Triádico 2 (Acento Azul): #5c749d */
-/* Neutral Claro: #f8f8f8 */
-/* Neutral Oscuro (Texto): #333333 */
-/* ----------------------------------- */
 
-/* 1. ESTILOS BÁSICOS & LAYOUT */
 body { 
     margin: 0; 
     font-family:Arial, Helvetica, sans-serif; 
@@ -15,7 +6,7 @@ body {
     display: flex; 
     flex-direction: column; 
     min-height: 100vh;
-    /* Aplicamos un neutral muy claro para el fondo principal */
+    /* Aplicamos un neutral claro para el fondo principal */
     background-color: #f1eee9; 
     color: #333333; /* Texto general oscuro */
 }
@@ -31,7 +22,7 @@ main {
     padding: 20px; 
 }
 
-/* 2. HEADER Y FOOTER */
+
 header { 
     /* Usamos el color base principal */
     background-color: #c1a9b2; 
@@ -79,19 +70,19 @@ footer {
     color: var(--color-primary-accent); /* Color primario al hacer hover */
     border-color: rgb(255, 255, 255);
 }
-/* 3. ESTILOS DE GRID Y PRODUCTOS (PERSONALIZACIÓN) */
+
 
 /* Los Contenedores (Columnas) del Grid Personalizado */
 .grid-col { 
     border: 1px solid #ccc; 
     padding: 15px;
-    /* Usamos el Triádico 1 (Verde) como fondo suave para destacar las columnas */
-    background-color: #f0f8ee; /* Versión muy clara del #749d5c */
+    
+    background-color: #f0f8ee; 
 }
 
 /* Estilos para los títulos dentro de las columnas */
 .grid-col h3 { 
-    /* Usamos el Triádico 2 (Azul) como línea de acento */
+   
     border-bottom: 2px solid #5c749d; 
     padding-bottom: 5px; 
     margin-top: 0; 
